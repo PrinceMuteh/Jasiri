@@ -17,6 +17,7 @@ const team = [
   { initials: "SM", name: "Sharafadeen Mubarak", role: "CEO / Founder" },
   { initials: "FA", name: "Fatima Arogundade", role: "COO" },
   { initials: "GA", name: "Godwin Adejoh", role: "CTO" },
+  { initials: "IA", name: "Ikwuegbu Anthony", role: "Director of Tech" },
   { initials: "PE", name: "Prince Etatuvie", role: "Head of R&D" },
   { initials: "MA", name: "Masud Abdullahi", role: "Head of Communications" },
   { initials: "SE", name: "Samuel Efewengbe", role: "Head of Admin" },
